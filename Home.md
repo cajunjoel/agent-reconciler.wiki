@@ -1,3 +1,7 @@
-Welcome to the agent-reconciler wiki!
+The Smithsonian Libraries has several data sets that contain names of people and organizations. We are interested in attempting to connect these databases together using the names of people in order to find overlap between them and gaps in the content that could be improved. Additionally, we offer 10,000 digitized books on our website and for the authors for those books we would like to present some additional biographical information on the authors “home page.”
 
-More info coming soon...
+To this end, we sought to find web-friendly identifiers for authors using OpenRefine or existing information in our Library Catalog (SIRIS) in order to more definitively and reliably connect authors together both within our databases and outside of the Institution on the web, such as with Wikipedia.
+
+For the purposes of this wiki, we will refer to this collection of names as **The Reconciler** since it is both a database and a process for reconciling names. Databases or systems that supply information to the Reconciler are referred to as **Remote Databases** and resources on the web are referred to by name or as a **Web-based Dataset**. An ID of a name that exists in a Web-based Dataset and is in common use will be referred to as am **Authority Identifier**. This includes systems like Library of Congress NAF, Getty ULAN, VIAF, Wikidata, etc.
+
+We have plans to investigate SNAC as a potential Web-Based Dataset to use in the Reconciler.
